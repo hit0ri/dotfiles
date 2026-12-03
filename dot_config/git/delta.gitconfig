@@ -12,3 +12,9 @@
 	path = delta-themes/kanagawa-paper-ink.gitconfig
 [include]
 	path = delta-themes/kanagawa-paper-canvas.gitconfig
+[include]
+	path = delta-themes/kanagawa-wave.gitconfig
+[include]
+	path = delta-themes/kanagawa-dragon.gitconfig
+[include]
+	path = delta-themes/kanagawa-lotus.gitconfig

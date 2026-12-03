@@ -1,0 +1,73 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Wave
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://wezterm.org/config/appearance.html
+# -----------------------------------------------------------------------------
+
+[colors]
+foreground = "#DCD7BA"
+background = "#1F1F28"
+cursor_bg = "#7E9CD8"
+cursor_border = "#7E9CD8"
+cursor_fg = "#1F1F28"
+selection_bg = "#223249"
+selection_fg = "#DCD7BA"
+split = "#938AA9"
+compose_cursor = "#7E9CD8"
+scrollbar_thumb = "#363646"
+
+ansi = [
+  "#16161D",
+  "#C34043",
+  "#76946A",
+  "#C0A36E",
+  "#7E9CD8",
+  "#957FB8",
+  "#6A9589",
+  "#C8C093",
+]
+brights = [
+  "#727169",
+  "#E82424",
+  "#98BB6C",
+  "#E6C384",
+  "#7FB4CA",
+  "#938AA9",
+  "#7AA89F",
+  "#DCD7BA",
+]
+
+[colors.indexed]
+16 = "#FFA066"
+17 = "#FF5D62"
+
+[colors.tab_bar]
+background = "#16161D"
+inactive_tab_edge = "#658594"
+
+[colors.tab_bar.active_tab]
+fg_color = "#7E9CD8"
+bg_color = "#2A2A37"
+intensity = "Bold"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#C8C093"
+bg_color = "#16161D"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#7FB4CA"
+bg_color = "#2A2A37"
+
+[colors.tab_bar.new_tab]
+fg_color = "#C8C093"
+bg_color = "#16161D"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#7FB4CA"
+bg_color = "#2A2A37"
+intensity = "Bold"
+
+[metadata]
+name = "kanagawa-wave"
+author = "rebelot"
+origin_url = "https://github.com/rebelot/kanagawa.nvim"

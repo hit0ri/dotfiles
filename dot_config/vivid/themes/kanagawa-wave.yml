@@ -1,0 +1,128 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Wave
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://github.com/sharkdp/vivid
+# -----------------------------------------------------------------------------
+colors:
+  background_color: '1F1F28'
+  white: 'C8C093'
+  red: 'C34043'
+  green: '76946A'
+  yellow: 'C0A36E'
+  blue: '7E9CD8'
+  pink: '957FB8'
+  cyan: '6A9589'
+
+  light_red: 'E82424'
+  light_green: '98BB6C'
+  light_blue: '7FB4CA'
+  light_pink: '938AA9'
+  light_cyan: '7AA89F'
+
+  black: '16161D'
+  gray: '1a1a22'
+  darkgray: '181820'
+  darkergray: '16161D'
+
+core:
+  normal_text: {}
+  regular_file: {}
+  reset_to_normal: {}
+
+  directory:
+    foreground: light_blue
+
+  symlink:
+    foreground: light_pink
+
+  multi_hard_link: {}
+
+  fifo:
+    foreground: black
+    background: blue
+
+  socket:
+    foreground: black
+    background: light_pink
+
+  door:
+    foreground: black
+    background: light_pink
+
+  block_device:
+    foreground: light_cyan
+    background: darkergray
+
+  character_device:
+    foreground: light_pink
+    background: darkergray
+
+  broken_symlink:
+    foreground: black
+    background: red
+
+  missing_symlink_target:
+    foreground: black
+    background: red
+
+  setuid: {}
+
+  setgid: {}
+
+  file_with_capability: {}
+
+  sticky_other_writable: {}
+
+  other_writable: {}
+
+  sticky: {}
+
+  executable_file:
+    foreground: light_red
+
+text:
+  special:
+    foreground: background_color
+    background: yellow
+
+  todo:
+    font-style: bold
+
+  licenses:
+    foreground: gray
+
+  configuration:
+    foreground: yellow
+
+  other:
+    foreground: yellow
+
+markup:
+  foreground: yellow
+
+programming:
+  source:
+    foreground: green
+
+  tooling:
+    foreground: light_green
+
+    continuous-integration:
+      foreground: green
+
+media:
+  foreground: pink
+
+office:
+  foreground: cyan
+
+archives:
+  foreground: light_cyan
+  font-style: underline
+
+executable:
+  foreground: light_red
+  font-style: bold
+
+unimportant:
+  foreground: darkgray

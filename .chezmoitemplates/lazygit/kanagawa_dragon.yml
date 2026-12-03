@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Dragon
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://github.com/jesseduffield/lazygit
+# -----------------------------------------------------------------------------
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#8ba4b0"
+      - "bold"
+    inactiveBorderColor:
+      - "#54546D"
+    searchingActiveBorderColor:
+      - "#2D4F67"
+      - "bold"
+    optionsTextColor:
+      - "#8ba4b0"
+    selectedLineBgColor:
+      - "#393836"
+    cherryPickedCommitFgColor:
+      - "#625e5a"
+    cherryPickedCommitBgColor:
+      - "#b6927b"
+    markedBaseCommitFgColor:
+      - "#625e5a"
+    markedBaseCommitBgColor:
+      - "#8ba4b0"
+    unstagedChangesColor:
+      - "#DCA561"
+    defaultFgColor:
+      - "#c5c9c5"

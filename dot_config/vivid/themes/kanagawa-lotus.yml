@@ -1,0 +1,128 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Lotus
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://github.com/sharkdp/vivid
+# -----------------------------------------------------------------------------
+colors:
+  background_color: 'f2ecbc'
+  white: '545464'
+  red: 'c84053'
+  green: '6f894e'
+  yellow: '77713f'
+  blue: '4d699b'
+  pink: 'b35b79'
+  cyan: '597b75'
+
+  light_red: 'd7474b'
+  light_green: '6e915f'
+  light_blue: '6693bf'
+  light_pink: '624c83'
+  light_cyan: '5e857a'
+
+  black: 'd5cea3'
+  gray: 'e5ddb0'
+  darkgray: 'dcd5ac'
+  darkergray: 'd5cea3'
+
+core:
+  normal_text: {}
+  regular_file: {}
+  reset_to_normal: {}
+
+  directory:
+    foreground: light_blue
+
+  symlink:
+    foreground: light_pink
+
+  multi_hard_link: {}
+
+  fifo:
+    foreground: black
+    background: blue
+
+  socket:
+    foreground: black
+    background: light_pink
+
+  door:
+    foreground: black
+    background: light_pink
+
+  block_device:
+    foreground: light_cyan
+    background: darkergray
+
+  character_device:
+    foreground: light_pink
+    background: darkergray
+
+  broken_symlink:
+    foreground: black
+    background: red
+
+  missing_symlink_target:
+    foreground: black
+    background: red
+
+  setuid: {}
+
+  setgid: {}
+
+  file_with_capability: {}
+
+  sticky_other_writable: {}
+
+  other_writable: {}
+
+  sticky: {}
+
+  executable_file:
+    foreground: light_red
+
+text:
+  special:
+    foreground: background_color
+    background: yellow
+
+  todo:
+    font-style: bold
+
+  licenses:
+    foreground: gray
+
+  configuration:
+    foreground: yellow
+
+  other:
+    foreground: yellow
+
+markup:
+  foreground: yellow
+
+programming:
+  source:
+    foreground: green
+
+  tooling:
+    foreground: light_green
+
+    continuous-integration:
+      foreground: green
+
+media:
+  foreground: pink
+
+office:
+  foreground: cyan
+
+archives:
+  foreground: light_cyan
+  font-style: underline
+
+executable:
+  foreground: light_red
+  font-style: bold
+
+unimportant:
+  foreground: darkgray

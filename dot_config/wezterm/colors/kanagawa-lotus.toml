@@ -1,0 +1,73 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Lotus
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://wezterm.org/config/appearance.html
+# -----------------------------------------------------------------------------
+
+[colors]
+foreground = "#545464"
+background = "#f2ecbc"
+cursor_bg = "#4d699b"
+cursor_border = "#4d699b"
+cursor_fg = "#f2ecbc"
+selection_bg = "#c9cbd1"
+selection_fg = "#545464"
+split = "#766b90"
+compose_cursor = "#4d699b"
+scrollbar_thumb = "#e4d794"
+
+ansi = [
+  "#1F1F28",
+  "#c84053",
+  "#6f894e",
+  "#77713f",
+  "#4d699b",
+  "#b35b79",
+  "#597b75",
+  "#545464",
+]
+brights = [
+  "#8a8980",
+  "#d7474b",
+  "#6e915f",
+  "#836f4a",
+  "#6693bf",
+  "#624c83",
+  "#5e857a",
+  "#43436c",
+]
+
+[colors.indexed]
+16 = "#e98a00"
+17 = "#e82424"
+
+[colors.tab_bar]
+background = "#d5cea3"
+inactive_tab_edge = "#5a7785"
+
+[colors.tab_bar.active_tab]
+fg_color = "#4d699b"
+bg_color = "#e7dba0"
+intensity = "Bold"
+
+[colors.tab_bar.inactive_tab]
+fg_color = "#43436c"
+bg_color = "#d5cea3"
+
+[colors.tab_bar.inactive_tab_hover]
+fg_color = "#6693bf"
+bg_color = "#e7dba0"
+
+[colors.tab_bar.new_tab]
+fg_color = "#43436c"
+bg_color = "#d5cea3"
+
+[colors.tab_bar.new_tab_hover]
+fg_color = "#6693bf"
+bg_color = "#e7dba0"
+intensity = "Bold"
+
+[metadata]
+name = "kanagawa-lotus"
+author = "rebelot"
+origin_url = "https://github.com/rebelot/kanagawa.nvim"

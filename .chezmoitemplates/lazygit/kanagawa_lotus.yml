@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Lotus
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://github.com/jesseduffield/lazygit
+# -----------------------------------------------------------------------------
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#4d699b"
+      - "bold"
+    inactiveBorderColor:
+      - "#716e61"
+    searchingActiveBorderColor:
+      - "#b5cbd2"
+      - "bold"
+    optionsTextColor:
+      - "#4d699b"
+    selectedLineBgColor:
+      - "#e4d794"
+    cherryPickedCommitFgColor:
+      - "#a09cac"
+    cherryPickedCommitBgColor:
+      - "#cc6d00"
+    markedBaseCommitFgColor:
+      - "#a09cac"
+    markedBaseCommitBgColor:
+      - "#4d699b"
+    unstagedChangesColor:
+      - "#de9800"
+    defaultFgColor:
+      - "#545464"

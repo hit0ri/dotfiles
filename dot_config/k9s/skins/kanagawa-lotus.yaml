@@ -1,0 +1,116 @@
+k9s:
+  body:
+    fgColor: "#545464"
+    bgColor: "#F2ECBC"
+    logoColor: "#624C83"
+    logoColorMsg: "#545464"
+    logoColorInfo: "#6E915F"
+    logoColorWarn: "#77713F"
+    logoColorError: "#D7474B"
+  prompt:
+    fgColor: "#545464"
+    bgColor: "#D5CEA3"
+    suggestColor: "#4D699B"
+    border:
+      command: "#77713F"
+      default: "#6E915F"
+  help:
+    fgColor: "#545464"
+    bgColor: "#F2ECBC"
+    sectionColor: "#6E915F"
+    keyColor: "#77713F"
+    numKeyColor: "#4D699B"
+  frame:
+    title:
+      fgColor: "#597B75"
+      bgColor: "#F2ECBC"
+      highlightColor: "#B35B79"
+      counterColor: "#77713F"
+      filterColor: "#6E915F"
+    border:
+      fgColor: "#8A8980"
+      focusColor: "#77713F"
+    menu:
+      fgColor: "#545464"
+      keyColor: "#77713F"
+      numKeyColor: "#4D699B"
+    crumbs:
+      fgColor: "#F2ECBC"
+      bgColor: "#4D699B"
+      activeColor: "#77713F"
+    status:
+      newColor: "#4D699B"
+      modifyColor: "#624C83"
+      addColor: "#6E915F"
+      pendingColor: "#CC6D00"
+      errorColor: "#D7474B"
+      highlightColor: "#77713F"
+      killColor: "#B35B79"
+      completedColor: "#8A8980"
+  info:
+    fgColor: "#CC6D00"
+    sectionColor: "#545464"
+    cpuColor: "#6E915F"
+    memColor: "#624C83"
+    k9sRevColor: "#8A8980"
+  views:
+    table:
+      fgColor: "#545464"
+      bgColor: "#F2ECBC"
+      cursorFgColor: "#E7DBA0"
+      cursorBgColor: "#E4D794"
+      markColor: "#77713F"
+      header:
+        fgColor: "#77713F"
+        bgColor: "#F2ECBC"
+        sorterColor: "#597B75"
+    xray:
+      fgColor: "#545464"
+      bgColor: "#F2ECBC"
+      cursorColor: "#E4D794"
+      cursorTextColor: "#F2ECBC"
+      graphicColor: "#B35B79"
+    charts:
+      bgColor: "#F2ECBC"
+      chartBgColor: "#F2ECBC"
+      dialBgColor: "#F2ECBC"
+      focusFgColor: "#545464"
+      focusBgColor: "#CC6D00"
+      defaultDialColors:
+        - "#6E915F"
+        - "#D7474B"
+      defaultChartColors:
+        - "#6E915F"
+        - "#D7474B"
+      resourceColors:
+        cpu:
+          - "#624C83"
+          - "#4D699B"
+        mem:
+          - "#77713F"
+          - "#CC6D00"
+    picker:
+      mainColor: "#545464"
+      focusColor: "#77713F"
+      shortcutColor: "#4D699B"
+    yaml:
+      keyColor: "#4D699B"
+      valueColor: "#545464"
+      colonColor: "#8A8980"
+    logs:
+      fgColor: "#545464"
+      bgColor: "#F2ECBC"
+      indicator:
+        fgColor: "#624C83"
+        bgColor: "#F2ECBC"
+        toggleOnColor: "#6E915F"
+        toggleOffColor: "#8A8980"
+  dialog:
+    fgColor: "#77713F"
+    bgColor: "#E4D794"
+    buttonFgColor: "#F2ECBC"
+    buttonBgColor: "#8A8980"
+    buttonFocusFgColor: "#F2ECBC"
+    buttonFocusBgColor: "#B35B79"
+    labelFgColor: "#545464"
+    fieldFgColor: "#545464"

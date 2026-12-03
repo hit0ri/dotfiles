@@ -1,0 +1,32 @@
+# -----------------------------------------------------------------------------
+# Kanagawa Wave
+# Upstream: https://github.com/rebelot/kanagawa.nvim
+# URL: https://github.com/jesseduffield/lazygit
+# -----------------------------------------------------------------------------
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#7E9CD8"
+      - "bold"
+    inactiveBorderColor:
+      - "#54546D"
+    searchingActiveBorderColor:
+      - "#2D4F67"
+      - "bold"
+    optionsTextColor:
+      - "#7E9CD8"
+    selectedLineBgColor:
+      - "#363646"
+    cherryPickedCommitFgColor:
+      - "#54546D"
+    cherryPickedCommitBgColor:
+      - "#FFA066"
+    markedBaseCommitFgColor:
+      - "#54546D"
+    markedBaseCommitBgColor:
+      - "#7E9CD8"
+    unstagedChangesColor:
+      - "#DCA561"
+    defaultFgColor:
+      - "#DCD7BA"

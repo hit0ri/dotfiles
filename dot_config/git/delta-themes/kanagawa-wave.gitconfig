@@ -1,0 +1,32 @@
+[delta "kanagawa-wave"]
+    dark = true
+    syntax-theme = kanagawa-wave
+
+    # Diff content
+    zero-style = syntax
+    minus-style = syntax "#43242B"
+    minus-emph-style = syntax bold "#7F3035"
+    plus-style = syntax "#2B3328"
+    plus-emph-style = syntax bold "#4E6147"
+    whitespace-error-style = "#C34043" reverse
+
+    # Files and hunks
+    file-style = bold "#7E9CD8"
+    file-decoration-style = "#54546D" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#363646" box
+    hunk-header-file-style = "#7E9CD8"
+    hunk-header-line-number-style = "#E6C384"
+
+    # Line numbers
+    line-numbers = true
+    line-numbers-left-style = "#727169"
+    line-numbers-minus-style = "#C34043"
+    line-numbers-plus-style = "#76946A"
+    line-numbers-right-style = "#727169"
+    line-numbers-zero-style = "#54546D"
+
+    # Commits and navigation
+    commit-style = bold "#D27E99"
+    commit-decoration-style = "#54546D" box
+    navigate = true

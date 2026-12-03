@@ -1,0 +1,32 @@
+[delta "kanagawa-lotus"]
+    light = true
+    syntax-theme = kanagawa-lotus
+
+    # Diff content
+    zero-style = syntax
+    minus-style = syntax "#D9A594"
+    minus-emph-style = syntax bold "#D88C7F"
+    plus-style = syntax "#B7D0AE"
+    plus-emph-style = syntax bold "#A1BC97"
+    whitespace-error-style = "#D7474B" reverse
+
+    # Files and hunks
+    file-style = bold "#4D699B"
+    file-decoration-style = "#A09CAC" ul
+    hunk-header-style = file line-number syntax
+    hunk-header-decoration-style = "#E4D794" box
+    hunk-header-file-style = "#4D699B"
+    hunk-header-line-number-style = "#77713F"
+
+    # Line numbers
+    line-numbers = true
+    line-numbers-left-style = "#8A8980"
+    line-numbers-minus-style = "#D7474B"
+    line-numbers-plus-style = "#6E915F"
+    line-numbers-right-style = "#8A8980"
+    line-numbers-zero-style = "#A09CAC"
+
+    # Commits and navigation
+    commit-style = bold "#B35B79"
+    commit-decoration-style = "#A09CAC" box
+    navigate = true
