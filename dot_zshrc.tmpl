@@ -139,7 +139,7 @@ autoload -Uz bashcompinit && bashcompinit
 zmodload zsh/complist
 zstyle ':completion:*' completer _extensions _complete _files
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
-zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
+zstyle ':completion:*:default' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' menu select
 zstyle ':completion:*' use-cache true
 zstyle ':completion:*' cache-path "$ZSH_CACHE_DIR/zcompcache"
@@ -152,6 +152,9 @@ zstyle ':completion:*:descriptions' format '%F{yellow}-- %d --%f'
 zstyle ':completion:*:warnings' format '%F{red}-- no matches found --%f'
 zstyle ':completion:*:default' list-prompt '%S%M matches%s'
 zstyle ':completion:*:functions' ignored-patterns '_*'
+
+# _cd runs cd in a subshell for ../ prefixes, which fires the chpwd hooks
+autoload +X _cd && functions[_cd]="local -a chpwd_functions; $functions[_cd]"
 
 #-------------------------------------------------
 # Keybindings
