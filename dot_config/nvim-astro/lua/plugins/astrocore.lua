@@ -94,8 +94,5 @@ return {
         -- ["<"] = { "<gv" },
       },
     },
-    rooter = {
-      autochdir = true,
-    },
   },
 }
