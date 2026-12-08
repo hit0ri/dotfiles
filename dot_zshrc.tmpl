@@ -85,8 +85,8 @@ fi
 
   if (($+commands[bfs])); then
     local _bfs_exclude=${(j: -o -name :)_excludes}
-    export FZF_DEFAULT_COMMAND="bfs . -mindepth 1 \( -type f -o -type d \) -exclude \( -name ${_bfs_exclude} \) -printf '%P\n' 2>/dev/null"
-    export FZF_ALT_C_COMMAND="bfs . -mindepth 1 -type d -exclude \( -name ${_bfs_exclude} \) -printf '%P\n' 2>/dev/null"
+    export FZF_DEFAULT_COMMAND="bfs -s . -mindepth 1 \( -type f -o -type d \) -exclude \( -name ${_bfs_exclude} \) -printf '%P\n' 2>/dev/null"
+    export FZF_ALT_C_COMMAND="bfs -s . -mindepth 1 -type d -exclude \( -name ${_bfs_exclude} \) -printf '%P\n' 2>/dev/null"
   elif (($+commands[fd])); then
     local _fd_exclude=${(j: --exclude :)_excludes}
     export FZF_DEFAULT_COMMAND="fd --hidden --exclude ${_fd_exclude} --type file --type directory"
@@ -100,7 +100,7 @@ fi
   fi
 
   export FZF_CTRL_T_OPTS="--bind ctrl-/:toggle-preview --preview 'if [[ -d {} ]]; then ${_ls} -1F {}; else bat --color=always --line-range :500 {}; fi'"
-  export FZF_ALT_C_OPTS="--bind ctrl-/:toggle-preview --preview '${_ls} -1F {}'"
+  export FZF_ALT_C_OPTS="--scheme=history --bind ctrl-/:toggle-preview --preview '${_ls} -1F {}'"
 }
 
 ((${+FZF_DEFAULT_COMMAND})) && export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
